@@ -16,7 +16,7 @@ const engine = new ParticleWebGLEngine(canvas);
 const cache = { warm: null, rainbow: null };
 
 let lightStyle = "warm";
-let showBox = true;
+let showBox = false;
 let rotatePaused = false;
 
 let yaw = -0.25;

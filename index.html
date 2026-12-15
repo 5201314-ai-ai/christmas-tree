@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Merry Christmas · 3D 粒子圣诞树</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="loading">正在点亮 3D 圣诞树，请稍候...</div>
+
+  <canvas id="gl-canvas"></canvas>
+
+  <header id="tree-greeting">
+    <div class="title">Merry Christmas</div>
+    <div class="subtitle">愿你的每一个冬天，都有温暖的光</div>
+  </header>
+
+  <nav id="dock" aria-label="灯光控制">
+    <button id="btn-lights" class="dock-btn" type="button">💡 切换彩灯</button>
+    <button id="btn-replay" class="dock-btn" type="button">✨ 重播凝聚</button>
+  </nav>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
